@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Talento Academy — Learn, Connect, Grow</title>
+<meta name="description" content="Premium tech education, affordable and accessible. Discover courses, workshops and mentors at Talento Academy, with a WhatsApp AI Assistant answering students 24/7.">
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head><body>
+<header class="nav"><a class="logo" href="#top">TALENTO<span>.</span></a>
+<nav id="menu"><a href="#whatsapp-assistant">WhatsApp AI</a><a href="#courses">Courses</a><a href="#workshops">Workshops</a><a href="#mentors">Mentors</a><a href="#community">Community</a><a href="#register" class="btn small">Register</a></nav>
+<button class="burger" onclick="document.getElementById('menu').classList.toggle('open')" aria-label="Menu">☰</button></header>
+<main id="top">
+<section class="hero">
+<div class="hero-copy"><p class="pill">● Admissions open · Code Storm 2026</p>
+<h1>Premium tech<br>education,<br><mark>answered instantly.</mark></h1>
+<p class="lead">Discover courses and workshops, connect with mentors, and join a learning community built to make technology affordable and accessible for every student.</p>
+<div class="cta"><a class="btn" href="#courses">Explore courses →</a><button class="btn ghost" onclick="openChat()">Ask Talento AI</button></div>
+<div class="stats"><div><b>12+</b><span>Courses & workshops</span></div><div><b>8</b><span>Expert mentors</span></div><div><b>24/7</b><span>AI assistant</span></div><div><b>100%</b><span>Beginner friendly</span></div></div></div>
+<div class="hero-card reveal"><div class="orb"></div><div class="hero-art" aria-hidden="true"><svg viewBox="0 0 320 190"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C8FF00"/><stop offset="1" stop-color="#25d366"/></linearGradient></defs><rect x="8" y="18" width="304" height="154" rx="24" fill="#fff"/><rect x="28" y="38" width="150" height="34" rx="17" fill="#dcf8c6"/><rect x="120" y="84" width="172" height="40" rx="18" fill="#111"/><circle cx="52" cy="140" r="18" fill="url(#g1)"/><path d="M44 140l6 6 12-13" stroke="#111" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="82" y="130" width="130" height="12" rx="6" fill="#ddd"/><rect x="82" y="150" width="90" height="10" rx="5" fill="#eee"/><text x="42" y="60" font-family="Inter" font-size="14" font-weight="700">Which AI course?</text><text x="138" y="108" font-family="Inter" font-size="14" font-weight="700" fill="#C8FF00">Agentic AI Foundations ✦</text></svg><span class="float-chip fc1">💬 WhatsApp AI</span><span class="float-chip fc2">⚡ Answered in 2s</span><span class="float-chip fc3">🎓 Certificate</span></div><p class="mini">FEATURED WORKSHOP</p><h3>Agentic AI<br>Bootcamp</h3><p>Build your first AI agent in one weekend. No experience needed.</p><ul><li>✓ Live, hands-on projects</li><li>✓ Mentor feedback</li><li>✓ Certificate included</li></ul><a href="#register" class="btn lime">Reserve my seat</a><p class="seats">Only 9 seats left</p></div>
+</section>
+<section class="marquee">AI ✦ WEB DEVELOPMENT ✦ DATA ✦ DESIGN ✦ CYBERSECURITY ✦ MOBILE ✦ CLOUD ✦ AI ✦ WEB DEVELOPMENT ✦ DATA ✦ DESIGN ✦</section>
+<section id="whatsapp-assistant" class="section whatsapp reveal"><div class="wa-copy"><p class="eyebrow">01 — INNOVATIVE FEATURE <span class="live-badge"><i></i>LIVE DEMO</span></p><h2>Ask on WhatsApp.<br><mark>Get answered instantly.</mark></h2><p class="wa-lead">Students already live on WhatsApp, so Talento meets them there. One tap, and our AI Assistant answers course, fee and workshop questions in seconds, helps students register, and sends timely reminders — so no inquiry is ever missed, even at midnight.</p><div class="wa-trust"><div><b>&lt;5s</b><span>Average reply</span></div><div><b>24/7</b><span>Always online</span></div><div><b>0</b><span>Missed inquiries</span></div></div>
+<div class="wa-benefits"><article><span>◷</span><div><h3>24/7 instant answers</h3><p>Courses, fees, timings and seats, answered in seconds.</p></div></article><article><span>🔔</span><div><h3>Workshop reminders</h3><p>Registered students get a friendly reminder before their session.</p></div></article><article><span>✓</span><div><h3>Registration help</h3><p>Guided step by step from first question to confirmed seat.</p></div></article><article><span>✦</span><div><h3>Mentor matching</h3><p>Suggests the right mentor for each student goal and level.</p></div></article></div>
+<div class="cta"><button class="btn lime wa-cta" onclick="document.getElementById('waInput').focus();waQuick('Assalamualaikum! I am a beginner, which AI course should I start with?')">Try the live WhatsApp Assistant →</button><a class="btn ghost" href="#register">Register now</a></div><p class="note">👉 This phone is live — type a message or tap a question and the assistant replies instantly.</p></div>
+<div class="phone-wrap"><div class="phone-glow"></div><div class="phone" aria-label="Live WhatsApp AI Assistant demo"><div class="phone-head"><div class="wa-avatar">T<span class="online-dot"></span></div><div><b>Talento Academy</b><small id="waStatus">● online · AI Assistant</small></div><span class="wa-icons">📞 ⋮</span></div>
+<div class="phone-body" id="waBody"><p class="wa-day">TODAY · LIVE DEMO</p></div>
+<div class="wa-chips" id="waChips"></div>
+<form class="phone-input" id="waForm"><input id="waInput" placeholder="Message Talento AI…" autocomplete="off" aria-label="Message Talento WhatsApp AI"><button type="submit" aria-label="Send">➤</button></form></div>
+<span class="float-chip wa-fc1">🔔 Workshop reminder</span><span class="float-chip wa-fc2">✓✓ Seat reserved</span></div></section>
+<section id="courses" class="section reveal"><p class="eyebrow">02 — DISCOVER</p><h2>Find your course</h2>
+<div class="filters"><input id="search" type="search" placeholder="Search courses, skills, mentors…" oninput="render()">
+<select id="cat" onchange="render()"><option value="">All categories</option><option>AI</option><option>Development</option><option>Data</option><option>Design</option><option>Security</option></select>
+<select id="level" onchange="render()"><option value="">All levels</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div>
+<div id="grid" class="grid"></div><p id="empty" class="empty" hidden>No course matches. Try another search, or ask Talento AI below.</p></section>
+<section id="workshops" class="section dark reveal"><p class="eyebrow lime">03 — THIS MONTH</p><h2>Upcoming workshops</h2><div id="workshopGrid" class="grid"></div></section>
+<section id="mentors" class="section reveal"><p class="eyebrow">04 — LEARN FROM PEOPLE</p><h2>Meet your mentors</h2><div id="mentorGrid" class="grid mentors"></div></section>
+<section id="community" class="section community reveal"><div><p class="eyebrow">05 — COMMUNITY</p><h2>You do not<br>learn alone.</h2><p>Weekly study circles, project showcases, hackathon teams and mentor office hours. Students help students, and every project gets seen.</p><a class="btn" href="#register">Join the community</a></div>
+<div class="cards"><article>💬<h3>Study circles</h3><p>Small groups for every course, meeting weekly.</p></article><article>🏆<h3>Showcase days</h3><p>Present your project and get real feedback.</p></article><article>🤝<h3>Mentor hours</h3><p>Book a short intro call with any mentor.</p></article><article>🚀<h3>Hackathon teams</h3><p>Find teammates and build under pressure.</p></article></div></section>
+<section id="register" class="section register reveal"><div><p class="eyebrow">06 — START NOW</p><h2>Register in<br>60 seconds.</h2><p>Fill this form and our team will confirm your seat. Prefer chatting? Ask the WhatsApp AI Assistant above, or use the Talento AI assistant, bottom right.</p><p class="note">Your details are saved in this browser for the demo and shown back to you instantly.</p></div>
+<form id="regForm"><label>Full name<input required name="name" placeholder="Your name"></label>
+<label>Email<input required type="email" name="email" placeholder="you@example.com"></label>
+<label>Phone / WhatsApp<input required name="phone" placeholder="+92 …"></label>
+<label>I am interested in<select name="interest" id="interest"></select></label>
+<label>Message (optional)<textarea name="message" rows="3" placeholder="I am a beginner and want to learn AI…"></textarea></label>
+<button class="btn big" type="submit">Register now →</button><p id="success" class="success" hidden></p></form></section>
+</main>
+<footer><b>TALENTO.</b><span>Premium tech education, answered instantly.</span><span>Built by Dua Habib · Agentic AI Developer · Code Storm 2026</span></footer>
+<button id="chatBtn" onclick="toggleChat()" aria-label="Open Talento AI chat"><span class="chat-orb">✦</span><span>Ask AI</span><i class="ping"></i></button>
+<div id="chat" hidden><div class="chat-head"><div class="ai-avatar">✦<span class="online-dot"></span></div><div><b>Talento AI Assistant</b><small id="chatStatus">● Online · answers instantly</small></div><button onclick="toggleChat()" aria-label="Close chat">✕</button></div>
+<div id="chatBody"></div><div class="quick" id="quickChips"><button onclick="ask('What beginner AI courses do you have?')">Beginner AI</button><button onclick="ask('What are the fees?')">Fees</button><button onclick="ask('Upcoming workshops')">Workshops</button><button onclick="ask('How do I register?')">Register</button><button onclick="ask('Who are the mentors?')">Mentors</button><button onclick="ask('How does the WhatsApp AI Assistant work?')">WhatsApp AI</button></div>
+<form id="chatForm"><input id="chatInput" placeholder="Ask about courses, fees, mentors…" autocomplete="off"><button aria-label="Send">➤</button></form></div>
+<script src="script.js"></script></body></html>
